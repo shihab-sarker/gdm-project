@@ -1,0 +1,25 @@
+# config.yml - the settings of the analysis. All folders are relative to the project folder.
+# analysis/00_setup.R reads this file.
+
+folders:
+  raw_2022: data/raw/bdhs2022        # BDHS 2022: BDIR81FL.DTA and BDPR81FL.DTA (only read)
+  raw_2017: data/raw/bdhs2017_18     # BDHS 2017-18: BDIR7RFL.DTA and BDPR7RFL.DTA (only read)
+  processed: data/processed          # clean data, made by 01_data.R (records of women: never share)
+  tables: output/tables              # tables and numbers of the paper (csv)
+  figures: output/figures            # Figs. 1 and 2 of the paper
+
+glucose:
+  gdm: 5.1                           # mmol/L: fasting glucose from this value on is GDM
+  diabetes: 7.0                      # mmol/L: from this value on it is diabetes, not GDM
+  factor: 1.11                       # from whole blood to plasma: released value = reading x 1.11 / 18
+
+analysis:
+  covariates: [age_group, residence, wealth, trimester, bmi]             # adjusted models
+  decomposition: [age_group, residence, education, trimester, bmi]       # decomposition of the index
+  bootstrap: 1000                    # bootstrap samples for the confidence intervals
+  seed: 123                          # start of the random numbers
+
+figure:
+  width: 9                           # inches
+  dpi: 600                           # resolution of the png files
+  font: Arial
