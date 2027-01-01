@@ -1,0 +1,7 @@
+"Number","Value"
+"Collinearity, largest GVIF^(1/(2 df)), unconverted","1.07"
+"Goodness of fit, p value, unconverted","0.89"
+"Influential women left out in S15, unconverted","13"
+"Collinearity, largest GVIF^(1/(2 df)), released","1.05"
+"Goodness of fit, p value, released","0.68"
+"Influential women left out in S15, released","21"
