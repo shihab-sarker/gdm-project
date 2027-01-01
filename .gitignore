@@ -1,0 +1,25 @@
+# Data of the DHS Program and the records made from them: never share or commit
+data/
+
+# Kept on the author's computer only
+docs/
+.rcloneignore
+rclone
+
+# renv: installed packages (the versions are in renv.lock)
+renv/
+.Rprofile
+
+# R session files
+.here
+.Renviron
+.Rhistory
+.RData*
+.Rproj.user/
+.Ruserdata
+Rplots.pdf
+
+# OS and editor files
+Thumbs.db
+.DS_Store
+~$*
